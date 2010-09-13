@@ -1,7 +1,7 @@
 Thanks for checking out the New Relic RPM Agent repository on Github.
 
-This repository will have an edge version of the agent.  To get the stable version, download the plugin or gem from the newrelic project on rubyforge.
+This repository will generally have an edge version of the agent.  To get the stable version, download the plugin or gem from the newrelic project on rubyforge.
 
 Right now we develop on Subversion and copy the updates over to this Git repo.  Soon we will change this to sync the changes using git-svn.  At that time we will replace the repository so unforunately all the forks will break.  On the bright side, you'll get a much richer repository history.
 
-Please contact support at newrelic.com if you have any questions.
+Please submit bugs or issues at "our support site":http://support.newrelic.com.

@@ -2,8 +2,6 @@ Thanks for checking out the New Relic RPM Agent repository on Github.
 
 This repository will generally have an edge version of the agent.  To get the stable version, download the plugin or gem from the newrelic project on rubyforge.
 
-Agent rdocs for released version can be found "here":http://newrelic.rubyforge.org/newrelic_rpm.
-
-Agent rdocs for the unrelased edge can be found "here":http://newrelic.github.com/rpm.
+Agent API documentation can be found "here for the released version":http://newrelic.rubyforge.org/newrelic_rpm and "here for the edge.":http://newrelic.github.com/rpm
 
 Please submit bugs or issues at "our support site":http://support.newrelic.com.

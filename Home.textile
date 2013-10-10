@@ -4,6 +4,6 @@ The @master@ branch will always follow the latest stable, and development happen
 
 Each release is tagged with the release number - i.e. @3.0.0@ is tagged the same - branch @3.0.0_dev@ and tag @3.0.0@.
 
-Here's the "New Relic Ruby Agent API Documentation.":http://newrelic.github.com/rpm
+Here's the "New Relic Ruby Agent API Documentation.":http://rdoc.info/github/newrelic/rpm/master/frames
 
 Please submit bugs or issues at "our support site":http://support.newrelic.com

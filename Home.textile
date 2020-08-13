@@ -1,9 +1,5 @@
-Thanks for checking out the New Relic Ruby Agent repository on Github.
+Thanks for checking out the New Relic Ruby agent repository on GitHub.
 
-The @master@ branch will always follow the latest stable release, and development happens on development branches.
-
-Each release is tagged with the release number - i.e. @3.0.0@ is tagged the same - branch @3.0.0_dev@ and tag @3.0.0@.
+The @main@ branch will always follow the latest stable release, and development happens on development branches.
 
 Here's the "New Relic Ruby Agent API Documentation.":http://rdoc.info/github/newrelic/rpm/master/frames
-
-Please submit bugs or issues at "our support site":http://support.newrelic.com

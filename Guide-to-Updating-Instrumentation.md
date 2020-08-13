@@ -1,6 +1,6 @@
 Thanks for your interest in updating New Relic Ruby agent instrumentation! Your involvement will help make sure the Ruby agent keeps up to date with the newest versions of the gems you love.
 
-Whether you've grabbed an [existing issue](https://github.com/newrelic/newrelic-ruby-agent/issues) relating to updating instrumentation or submitted your own, here are the steps to follow to address it.
+Whether you've grabbed an existing issue labeled [help wanted](https://github.com/newrelic/newrelic-ruby-agent/labels/help%20wanted) or [good first issue](https://github.com/newrelic/newrelic-ruby-agent/labels/good%20first%20issue) relating to updating instrumentation or submitted your own, here are the steps to follow to address it.
 
 1. First, run our [multiverse](https://github.com/newrelic/newrelic-ruby-agent/blob/main/test/multiverse/README.md) integration test suite locally to see what changes, if any, need to be made to support a new version of your gem. Just add the new version of the gem whose instrumentation you're updating to the [envfile](https://github.com/newrelic/newrelic-ruby-agent/blob/main/test/multiverse/README.md#envfile) for the multiverse suite for that gem. Then, test your changes using `rake:test multiverse[name_of_suite]`.
 2. If you see any multiverse failures for the new environment you added to the envfile, they'll guide you to the updates that need to be made in our instrumentation to support the new gem version.

@@ -1,5 +1,0 @@
-Thanks for checking out the New Relic Ruby agent repository on GitHub.
-
-The @main@ branch will always follow the latest stable release, and development happens on development branches.
-
-Here's the "New Relic Ruby Agent API Documentation.":http://rdoc.info/github/newrelic/rpm/master/frames
